@@ -46,7 +46,11 @@ export function TopHud({
   return (
     <header className="top-hud">
       <div className="hud-brand" aria-label="星露小谷">
-        <img src="/valley-mark.svg" alt="" className="hud-brand__mark" />
+        <img
+          src={`${import.meta.env.BASE_URL}valley-mark.svg`}
+          alt=""
+          className="hud-brand__mark"
+        />
         <span className="hud-brand__copy">
           <strong>星露小谷</strong>
           <small>山谷物语</small>
